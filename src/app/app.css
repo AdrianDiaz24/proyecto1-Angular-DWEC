@@ -1,0 +1,21 @@
+.content-box {
+  padding: 1em;
+  border: 1px solid black;
+  margin-bottom: 1em;
+  transition: background-color 0.3s;
+}
+
+button {
+  margin-bottom: 1em;
+  padding: 0.5em 1em;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+input {
+  margin-top: 1em;
+  padding: 0.5em;
+  display: block;
+}

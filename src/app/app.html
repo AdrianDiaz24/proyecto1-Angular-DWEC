@@ -1,0 +1,17 @@
+<h1>{{ title }}</h1>
+
+<div #content class="content-box">
+  Contenido inicial del div.
+</div>
+
+<button (click)="addItem()">Añadir ítem</button>
+
+<ul>
+  <li *ngFor="let item of items">
+    {{ item }}
+  </li>
+</ul>
+
+<input type="text" (input)="onInputChange($event)" placeholder="Escribe aquí..." />
+
+<p>Texto en vivo: <strong>{{ inputText }}</strong></p>
